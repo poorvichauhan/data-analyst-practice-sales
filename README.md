@@ -2,6 +2,11 @@
 
 > Practice project by Poorvi Chauhan. All data is synthetic (generated for learning), not real company data.
 
+![Power BI Dashboard](powerbi-dashboard.png)
+
+## Live interactive dashboard
+Open `dashboard.html` in a browser — filter by category and region, KPI cards and charts update instantly.
+
 ## Goal
 Analyse 500 synthetic sales records to practise data cleaning, aggregation and business insights with Python (pandas-style logic), SQL and Excel.
 
@@ -35,3 +40,8 @@ See `queries.sql` — GROUP BY, ORDER BY, monthly trend, top category per region
 
 ## Skills practised
 Python, CSV data cleaning, aggregation, KPI calculation, SQL, insight writing.
+
+## Power BI dashboard
+- `powerbi-dashboard.png` — professional dashboard: KPI cards, donut chart, region chart with average line, key insights, monthly trend
+- `dax-measures.txt` — DAX measures used in Power BI (Total Revenue, Avg Order Value, Revenue Share %)
+- `dashboard.html` — interactive version with working filters
