@@ -1,0 +1,7 @@
+-- Power BI DAX measures for this practice dashboard (synthetic data)
+Total Revenue = SUM(sales[revenue])
+Total Orders = COUNTROWS(sales)
+Units Sold = SUM(sales[units])
+Avg Order Value = DIVIDE([Total Revenue], [Total Orders])
+Revenue Share % = DIVIDE([Total Revenue], CALCULATE([Total Revenue], ALL(sales[category])))
+Monthly Revenue = CALCULATE([Total Revenue], ALLEXCEPT(sales, sales[month]))
